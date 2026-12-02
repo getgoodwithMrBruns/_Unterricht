@@ -1,32 +1,32 @@
 English,German,Meaning,Category
 RAM,Arbeitsspeicher,Random Access Memory,Hardware
-DVD,Digital Versatile Disc,Digital Versatile Disc,Hardware / Storage
 USB,Universal Serial Bus,Universal Serial Bus,Hardware / Interface
-Open Source,Quelloffen,Software whose source code is freely available and modifiable,Software / Licensing
-Linux,Linux,Open-source Unix-like operating system,Software / Operating System
-Terminal,Kommandozeile / Terminal,Command-line interface to interact with the operating system,Software / System Tools
-HTML,HTML,Hypertext Markup Language (standard language for web pages),Software Development / Web
-Thunderbolt,Thunderbolt,High-speed hardware interface for connecting peripherals and displays,Hardware / Interface
 HDMI,HDMI,High-Definition Multimedia Interface (digital audio/video connection),Hardware / Interface
-smartboard,Interaktives Whiteboard / Smartboard,Interactive whiteboard display used for education and presentations,Hardware / Education Technology
-bytes,Bytes,Units of digital information storage (8 bits = 1 byte),Data / Storage Unit
+HTML,HTML,Hypertext Markup Language (standard language for web pages),Software Development / Web
+AI,Künstliche Intelligenz (KI),Artificial Intelligence,Software / Emerging Tech
 CPU,Hauptprozessor,Central Processing Unit,Hardware / Core Components
 DP,DisplayPort,DisplayPort (digital display interface standard),Hardware / Interface
 HDD,Festplatte (mechanisch),Hard Disk Drive,Hardware / Storage
+WAN,WAN,Wide Area Network (telecommunications network spanning large distance),Network
+LAN,LAN,Local Area Network (computer network within a limited area),Network
+FPS,Bilder pro Sekunde,Frames Per Second (frame rate of displays or games),Hardware / Display & Gaming
+GUI,Grafische Benutzeroberfläche,Graphical User Interface,Software / System Interface
+Open Source,Quelloffen,Software whose source code is freely available and modifiable,Software / Licensing
+Linux,Linux,Open-source Unix-like operating system,Software / Operating System
+Terminal,Kommandozeile / Terminal,Command-line interface to interact with the operating system,Software / System Tools
+Thunderbolt,Thunderbolt,High-speed hardware interface for connecting peripherals and displays,Hardware / Interface
+smartboard,Interaktives Whiteboard / Smartboard,Interactive whiteboard display used for education and presentations,Hardware / Education Technology
+bytes,Bytes,Units of digital information storage (8 bits = 1 byte),Data / Storage Unit
 Keyboard,Tastatur,Input device used to type text and enter commands,Hardware / Peripherals
 server,Server,Computer system providing data or services to other computers,Network / Infrastructure
+DVD,Digital Versatile Disc,Digital Versatile Disc,Hardware / Storage
 network,Netzwerk,System of interconnected computers or devices sharing resources,Network
-WAN,WAN,Wide Area Network (telecommunications network spanning large distance),Network
+IT administrator,IT-Administrator,Professional responsible for managing and maintaining IT infrastructure,IT Roles / Occupations
 Python,Python,High-level readable programming language,Software Development
 vibe coding,Vibe Coding,Programming by building software using natural language AI prompts,Software Development / Emerging Tech
 IP address,IP-Adresse,Internet Protocol address (unique identifier for network devices),Network
 programming languages,Programmiersprachen,Formal languages used to write instructions for computers,Software Development
-LAN,LAN,Local Area Network (computer network within a limited area),Network
-FPS,Bilder pro Sekunde,Frames Per Second (frame rate of displays or games),Hardware / Display & Gaming
-GUI,Grafische Benutzeroberfläche,Graphical User Interface,Software / System Interface
 keycap,Tasten kappe / Keycap,Removable cover layer on a mechanical keyboard key,Hardware / Peripherals
 monitor,Bildschirm / Monitor,Display device for visual output from a computer,Hardware / Peripherals
 account,Benutzerkonto,Registered user profile for accessing a system or service,Security / User Management
 cybersecurity,Cybersicherheit,Practice of protecting systems and networks from digital attacks,Cybersecurity
-AI,Künstliche Intelligenz (KI),Artificial Intelligence,Software / Emerging Tech
-IT administrator,IT-Administrator,Professional responsible for managing and maintaining IT infrastructure,IT Roles / Occupations
