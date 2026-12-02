@@ -10,4 +10,3 @@ hidey.color("green")
 hidey.shape("turtle")
 seeky.color("orange")
 seeky.shape("turtle")
-
