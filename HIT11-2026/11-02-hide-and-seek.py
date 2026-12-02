@@ -11,11 +11,10 @@ hidey.shape("turtle")
 seeky.color("orange")
 seeky.shape("turtle")
 
+def sXY(x, y):
+    seeky.goto(x, y)
 
-def seekySeek(wasmusshierstehen):
-    seeky.goto(hilfe hilfe hilfe)
-
-    if seeky.distance(hidey) irgendeinoperator 50:
+    if seeky.distance(hidey) <= 150:
         seeky.write("Found you!", font = ("Arial", 14, "normal"))
     else:
-    seeky.write("Where are you, hidey?")
+        seeky.write("Where are you, hidey?")
